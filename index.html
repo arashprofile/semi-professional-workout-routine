@@ -1436,7 +1436,7 @@
         };
 
         const jsonStr = JSON.stringify(payload, null, 2);
-        const fileName = `ASPWR_${fileSafeDate}.json`;
+        const fileName = `ASPWR_(${fileSafeDate}).json`;
 
         const blob = new Blob([jsonStr], { type: 'application/json;charset=utf-8' });
         const url = URL.createObjectURL(blob);
